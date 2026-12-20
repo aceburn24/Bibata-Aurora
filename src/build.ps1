@@ -133,6 +133,27 @@ $html | Out-File (Join-Path $root 'preview.html') -Encoding utf8
 Write-Host "Preview: $(Join-Path $root 'preview.html')"
 Remove-Item $spriteRoot -Recurse -Force -ErrorAction SilentlyContinue
 
+# One downloadable zip per set (dist\<scheme>.zip) - the README's download buttons link to these.
+if (-not $Tag) {
+    $dist = Join-Path $root 'dist'
+    New-Item -ItemType Directory -Force $dist | Out-Null
+    Add-Type -AssemblyName System.IO.Compression
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    foreach ($d in $builtDirs) {
+        $zip = Join-Path $dist ((Split-Path $d -Leaf) + '.zip')
+        if (Test-Path $zip) { Remove-Item $zip -Force }
+        # entries named "<set>/<file>" with forward slashes (portable); the zip contains the set folder itself
+        $leaf = Split-Path $d -Leaf
+        $archive = [IO.Compression.ZipFile]::Open($zip, [IO.Compression.ZipArchiveMode]::Create)
+        try {
+            Get-ChildItem $d -File | ForEach-Object {
+                [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $_.FullName, "$leaf/$($_.Name)", [IO.Compression.CompressionLevel]::Optimal)
+            }
+        } finally { $archive.Dispose() }
+    }
+    Write-Host "Zipped $($builtDirs.Count) sets into $dist"
+}
+
 # Verify: ask Windows itself (user32 LoadCursorFromFile, what the Mouse control panel uses) to load
 # every generated file. Catches files Windows would reject as "missing or corrupt" at install time.
 Add-Type -Namespace CursorCheck -Name User32 -MemberDefinition @'

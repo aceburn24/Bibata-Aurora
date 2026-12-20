@@ -16,6 +16,19 @@ An animated Windows cursor theme: **Bibata** shapes with **Apple-style** accents
 
 Open **`preview.html`** in a browser to see every cursor animating.
 
+## Download
+
+Pick a set, click its button to download the `.zip`, then: **unzip → right-click `install.inf` → Install**.
+
+| Size | Dark · animated | Light · animated | Dark · static | Light · static |
+|---|---|---|---|---|
+| **Small** | [![Dark Small](https://img.shields.io/badge/Download-Dark_Small-1c1c1e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Dark-Small.zip) | [![Light Small](https://img.shields.io/badge/Download-Light_Small-f2f2f7?style=for-the-badge&logo=windows&logoColor=black)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Light-Small.zip) | [![Dark Small Static](https://img.shields.io/badge/Download-Dark_Small-48484a?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Dark-Small-Static.zip) | [![Light Small Static](https://img.shields.io/badge/Download-Light_Small-d1d1d6?style=for-the-badge&logo=windows&logoColor=black)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Light-Small-Static.zip) |
+| **Normal** | [![Dark Normal](https://img.shields.io/badge/Download-Dark_Normal-1c1c1e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Dark-Normal.zip) | [![Light Normal](https://img.shields.io/badge/Download-Light_Normal-f2f2f7?style=for-the-badge&logo=windows&logoColor=black)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Light-Normal.zip) | [![Dark Normal Static](https://img.shields.io/badge/Download-Dark_Normal-48484a?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Dark-Normal-Static.zip) | [![Light Normal Static](https://img.shields.io/badge/Download-Light_Normal-d1d1d6?style=for-the-badge&logo=windows&logoColor=black)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Light-Normal-Static.zip) |
+| **Big** | [![Dark Big](https://img.shields.io/badge/Download-Dark_Big-1c1c1e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Dark.zip) | [![Light Big](https://img.shields.io/badge/Download-Light_Big-f2f2f7?style=for-the-badge&logo=windows&logoColor=black)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Light.zip) | [![Dark Big Static](https://img.shields.io/badge/Download-Dark_Big-48484a?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Dark-Static.zip) | [![Light Big Static](https://img.shields.io/badge/Download-Light_Big-d1d1d6?style=for-the-badge&logo=windows&logoColor=black)](https://github.com/aceburn24/Bibata-Aurora/raw/main/dist/Bibata-Aurora-Light-Static.zip) |
+
+*Animated:* every cursor moves (about 6–10 MB). *Static:* still cursors, with only Busy and Working spinning (about 1–2 MB).
+Not sure which size? **Normal** suits most screens, and **Small** matches the size of the default Windows arrow.
+
 ## Variants
 
 There are two editions, and each comes in 2 colors × 3 sizes:
@@ -61,6 +74,7 @@ src/
 └─ install.inf.template  Windows scheme installer template
 cursors/animated/        ready-to-install animated sets (generated)
 cursors/static/          ready-to-install static sets (generated)
+dist/                    one .zip per set, linked from the download buttons (generated)
 screenshots/             still previews used in this README (generated)
 preview.html             animated preview, Small -> Normal -> Big (generated, self-contained)
 docs/HANDOFF.md          design spec + "change X -> edit Y" map

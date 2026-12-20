@@ -1,3 +1,5 @@
+![Bibata Aurora v1](branding/banner-v1.png)
+
 # Bibata Aurora
 
 An animated Windows cursor theme: **Bibata** shapes with **Apple-style** accents and a touch of **Material**.

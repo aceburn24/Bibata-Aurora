@@ -7,4 +7,5 @@ desktop.ini
 # Local backups and test builds
 backups/
 *.zip
+!dist/*.zip
 cursors/*-Tilt*/

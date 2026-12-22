@@ -4,7 +4,10 @@
 
 An animated Windows cursor theme: **Bibata** shapes with **Apple-style** accents and a touch of **Material**.
 
-> ✨ **New: [Bibata Aurora 1.2](https://github.com/aceburn24/Bibata-Aurora-v1.2)** adds an Aurora swirl loader, a Working cursor
+> ✨ **New: [Bibata Aurora 2](https://github.com/aceburn24/Bibata-Aurora-v2)** puts the aurora light inside the whole cursor, with a new
+> eclipse loader and a see-through magnifier. It installs side by side with this version.
+>
+> **Also: [Bibata Aurora 1.2](https://github.com/aceburn24/Bibata-Aurora-v1.2)** adds an Aurora swirl loader, a Working cursor
 > nested on a spinning disc, and a 3D wobbling Unavailable. It installs side by side with this version.
 
 ![Dark](screenshots/preview-Dark.png)
